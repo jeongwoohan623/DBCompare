@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		05ABE7D02F28A3F600039E4D /* db_comparator.py in Resources */ = {isa = PBXBuildFile; fileRef = 05ABE7CF2F28A3F600039E4D /* db_comparator.py */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		05ABE7B62F28A3F600039E4D /* DBCompare.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DBCompare.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		05ABE7CF2F28A3F600039E4D /* db_comparator.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = db_comparator.py; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -33,6 +38,7 @@
 			isa = PBXGroup;
 			children = (
 				05ABE7B82F28A3F600039E4D /* DBCompare */,
+				05ABE7CE2F28A3F600039E4D /* Scripts */,
 				05ABE7B72F28A3F600039E4D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +49,14 @@
 				05ABE7B62F28A3F600039E4D /* DBCompare.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		05ABE7CE2F28A3F600039E4D /* Scripts */ = {
+			isa = PBXGroup;
+			children = (
+				05ABE7CF2F28A3F600039E4D /* db_comparator.py */,
+			);
+			path = Scripts;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -109,6 +123,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				05ABE7D02F28A3F600039E4D /* db_comparator.py in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -254,10 +269,9 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 7M7S64VSVD;
-				ENABLE_APP_SANDBOX = YES;
-				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -286,10 +300,9 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 7M7S64VSVD;
-				ENABLE_APP_SANDBOX = YES;
-				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (

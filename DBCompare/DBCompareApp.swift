@@ -1,10 +1,3 @@
-//
-//  DBCompareApp.swift
-//  DBCompare
-//
-//  Created by 한정우 on 1/27/26.
-//
-
 import SwiftUI
 
 @main
@@ -13,5 +6,6 @@ struct DBCompareApp: App {
         WindowGroup {
             ContentView()
         }
+        .defaultSize(width: 1100, height: 700)
     }
 }
